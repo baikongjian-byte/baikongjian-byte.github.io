@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Fetch single-file site
         env:
-          SOURCE_URL: https://aka.doubaocdn.com/s/bM18np4D3r
+          SOURCE_URL: https://aka.doubaocdn.com/s/3i7Uqq50y5
         run: |
           curl -fL --retry 5 --retry-delay 3 -o index.html "$SOURCE_URL"
           test "$(wc -c < index.html)" -gt 3000000
